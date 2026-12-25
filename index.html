@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self' http: https:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Check on-page SEO, headings, image descriptions, links and keyword usage. Export a WeboticRanks audit report from your browser.">
+<title>On-page SEO audit · WeboticRanks</title><link rel="stylesheet" href="style.css"></head>
+<body><header><strong><b>W</b> WeboticRanks</strong><span id="env">SEO Audit · 2.1</span></header>
+<main>
+<section id="intro">
+<small>ON-PAGE SEO AUDIT &nbsp; / &nbsp; 02</small>
+<h1>What’s holding your page back?</h1>
+<p>Review your page structure, check links and take away a prioritised list of fixes.</p>
+<form id="form">
+<div class="switch"><button type="button" id="direct" aria-pressed="true">Website URL</button><button type="button" id="paste" aria-pressed="false">HTML source</button></div>
+<label for="url">Page URL</label><input type="text" inputmode="url" required id="url" placeholder="https://example.com/services">
+<div id="source" hidden><label for="html">Page source</label>
+<textarea id="html" placeholder="Paste your HTML or choose a saved file"></textarea>
+<input id="file" aria-label="Choose HTML file" type="file" accept=".html,.htm"></div>
+<label for="keyword">Target keyword or phrase <span>· Optional</span></label>
+<input id="keyword" maxlength="100" placeholder="e.g. local SEO">
+<p class="hint" id="help"></p>
+<div class="actions"><button id="run">Run audit →</button><button class="light" type="button" id="demo">Try sample report</button></div>
+<p id="error" role="alert"></p>
+</form>
+<div class="strip"><strong>01 &nbsp; Technical checks</strong><strong>02 &nbsp; Content analysis</strong><strong>03 &nbsp; PDF report</strong></div>
+<p class="hint">For rendered pages, open the website in Chrome and click the WeboticRanks extension icon. <a href="https://github.com/asdevgaurh/seo-audit-tool#readme" target="_blank" rel="noopener">Setup guide ↗</a></p>
+</section>
+<section id="report" hidden>
+<div class="actions tools"><button class="light" id="back">← New audit</button><button id="print">Print / Save PDF</button></div>
+<div class="hero"><div><small id="mode"></small><h2 id="site"></h2><div id="summary"></div></div><div id="ring"><strong id="score"></strong><span>/ 100</span></div></div>
+<div class="tools" id="quick"><label for="phrase">Check a keyword in this report</label><input type="text" id="phrase" maxlength="100" placeholder="Type a keyword or phrase"></div>
+<div id="metrics"></div>
+<h2>Where to start</h2><div id="plan"></div>
+<div class="pair"><section><h2>Page timing</h2><article id="timing"></article></section>
+<section><h2>Content</h2><article id="content"></article></section></div>
+<h2>Audit findings</h2>
+<div id="list"></div>
+<div class="second">
+<h2>Link health</h2>
+<article><div id="status" aria-live="polite"></div><button class="light" id="probe">Check destinations</button><div id="results"></div></article>
+<h2>Heading outline</h2><div id="outline"></div>
+<p class="hint">The score covers on-page checks only. Speed, word frequency and destination responses are separate observations. Blank alt text can be appropriate for decorative images. This report does not confirm indexing or predict rankings.</p>
+<div class="cta"><div><small>WEBOTICRANKS</small><h2>Need help with these fixes?</h2></div><a href="https://weboticranks.com/" target="_blank" rel="noopener noreferrer">Talk to WeboticRanks ↗</a></div></div>
+</section>
+<footer>WeboticRanks · <a href="https://weboticranks.com" target="_blank" rel="noopener noreferrer">weboticranks.com</a></footer>
+</main><script src="audit.js"></script><script src="ui.js"></script></body></html>

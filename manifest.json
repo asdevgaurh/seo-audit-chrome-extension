@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "WeboticRanks SEO Audit",
+  "description": "Check the current page's on-page SEO and print a client report.",
+  "version": "2.1.0",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Audit this page"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "options_page": "index.html",
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
+}
